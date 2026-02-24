@@ -1,4 +1,5 @@
-name: Build and Deploy Flask App to Azure Web App - mlops-flask-webapp02
+
+name: Build and Deploy Flask App to Azure Web App -labuser14-webapp
 
 on:
   push:
@@ -26,6 +27,6 @@ jobs:
     - name: Deploy to Azure Web App
       uses: azure/webapps-deploy@v2
       with:
-        app-name: 'mlops-flask-webapp02'
+        app-name: 'labuser14-webapp'
         publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE }}
         package: .
